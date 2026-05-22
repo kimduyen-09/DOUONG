@@ -1,0 +1,37 @@
+/* Header & Nav */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logoImg {
+  height: 40px; /* Điều chỉnh chiều cao logo cho vừa vặn với thanh header */
+  width: auto;  /* Tự động điều chỉnh chiều rộng theo tỉ lệ */
+  display: block;
+  cursor: pointer;
+}
+
+/* Thêm hiệu ứng nhẹ khi di chuột vào logo */
+.logoImg:hover {
+  opacity: 0.8;
+}

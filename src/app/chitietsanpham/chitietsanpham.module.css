@@ -1,0 +1,62 @@
+/* The .slider class format you are using in your page.js file */
+.slider {
+    width: 100%;
+    max-width: 600px; /* Maximum width to prevent the frame from being too large */
+    height: auto;
+    border-radius: 12px; /* Softly rounded corners for the frame */
+    overflow: hidden; /* Crop the image if it overflows the rounded corners */
+    /* Creates a subtle shadow effect, making the frame look more three-dimensional and luxurious */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    /* Add a very thin and light border to create a delicate feel */
+    border: 1px solid #eaeaea;
+    /* Add padding between the border and the inner garment image */
+    padding: 10px;
+    background-color: #ffffff; /* White background color for the frame */
+    margin-bottom: 25px; /* Space between the product name and the product name below */
+}
+
+/* Make sure the photo of the shirt fits neatly inside the frame, without being stretched */
+.slider :global(.slick-slide) Image,
+.slider :global(.slick-slide) img {
+    border-radius: 8px; /* Rounds the corners of the image inside */
+    object-fit: contain !important; /* Maintains the correct garment proportions */
+}
+
+/* --- NEW SECTION TO SHOW THE BUTTON --- */
+
+/* 1. Make visible and shape the two translucent black circular buttons */
+.slider :global(.slick-prev),
+.slider :global(.slick-next) {
+    z-index: 10; /* Make the button appear on top of the image */
+    width: 40px; /* Button width */
+    height: 40px; /* Button height */
+    background: rgba(0, 0, 0, 0.3) !important; /* Faint black background */
+    border-radius: 50%; /* Rounded edges */
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 2. Make the white arrow appear inside the button */
+.slider :global(.slick-prev:before),
+.slider :global(.slick-next:before) {
+    color: #ffffff !important; /* White arrow */
+    font-size: 20px; /* Arrow size */
+    opacity: 1; /* Show 100% */
+}
+
+/* 3. Place the left button in the correct position. */
+.slider :global(.slick-prev) {
+    left: 15px;
+}
+
+/* 4. Place the right button in the correct position. */
+.slider :global(.slick-next) {
+    right: 15px;
+}
+
+/* 5. When you hover your mouse over the button, the background will darken */
+.slider :global(.slick-prev:hover),
+.slider :global(.slick-next:hover) {
+    background: rgba(0, 0, 0, 0.7) !important;
+}
